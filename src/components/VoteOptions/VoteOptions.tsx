@@ -1,4 +1,4 @@
-import styles from "@/components/VoteOptions/VoteOptions.module.css";
+import styles from "./VoteOptions.module.css";
 import { clsx } from "clsx";
 import type { VoteType } from "@/types/votes";
 

@@ -1,4 +1,4 @@
-import styles from "@/components/VoteStats/VoteStats.module.css";
+import styles from "./VoteStats.module.css";
 import type { Votes } from "@/types/votes";
 
 type VoteStatsProps = {
@@ -23,7 +23,7 @@ export function VoteStats({ votes, totalVotes, positiveRate }: VoteStatsProps) {
         Total: <strong>{totalVotes}</strong>
       </p>
       <p className={styles.stat}>
-        Positive: <strong>{positiveRate}</strong>
+        Positive: <strong>{positiveRate}% </strong>
       </p>
     </div>
   );

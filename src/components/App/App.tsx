@@ -4,7 +4,7 @@ import { CafeInfo } from "@/components/CafeInfo/CafeInfo";
 import type { Votes } from "@/types/votes";
 import type { VoteType } from "@/types/votes";
 import { VoteOptions } from "@/components/VoteOptions/VoteOptions";
-import { VoteStats } from "../VoteStats/VoteStats";
+import { VoteStats } from "@/components/VoteStats/VoteStats";
 import { Notification } from "@/components/Notification/Notification";
 
 export function App() {
